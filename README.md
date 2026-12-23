@@ -13,6 +13,11 @@ A sheet-metal modelling project featuring base and edge flanges, tab geometry, c
 - [Project preview](Metal-Part/Images/solidworks-model-preview.png)
 - [Project documentation](Metal-Part/Documentation/Metal-Part-Project-Report.docx)
 
+### 02. Robotic Gripper — CAD Modelling and Assembly Design
+A multi-component robotic gripper assembly featuring a servo-based actuation arrangement, connecting linkages, pivot connections, a supporting base and two gripping jaws.
+
+- [Project overview and design details](Robotic-Gripper/README.md)
+
 ## Software
 - SOLIDWORKS Design Standard 2026
 
