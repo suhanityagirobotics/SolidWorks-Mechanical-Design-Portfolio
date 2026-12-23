@@ -1,47 +1,23 @@
-# Sheet-Metal Component Design and Flat Pattern Development
+# SolidWorks Mechanical Design Portfolio
 
-A SolidWorks sheet-metal modelling project demonstrating the construction of a formed metal component with multiple flanges, tabs and cut features.
+A growing collection of mechanical CAD projects developed using SOLIDWORKS.
 
-## Project overview
+## Projects
 
-The part is modelled as a sheet-metal component. The SolidWorks feature tree visible in the project preview includes:
+### 01. Metal Part — Sheet-Metal Component Design
+A sheet-metal modelling project featuring base and edge flanges, tab geometry, cut features and flat-pattern development.
 
-- Sheet-Metal
-- Base-Flange and Edge-Flange features
-- Tab feature
-- Multiple Cut-Extrude features
-- Flat-Pattern feature
-
-The geometry includes a folded sheet-metal body with repeated holes and openings across its faces. The native part and drawing files are provided so the design can be inspected and edited in SolidWorks.
-
-## Files
-
-| Folder | Contents |
-|---|---|
-| `Model/` | Native SolidWorks part (`.SLDPRT`) |
-| `Drawings/` | Native SolidWorks drawing (`.SLDDRW`) |
-| `Images/` | SolidWorks model preview |
-| `Documentation/` | Space for a project report or exported drawing PDF |
+- [Project overview and modelling details](Metal-Part/README.md)
+- [Native SolidWorks part](Metal-Part/Model/Metal-Part.SLDPRT)
+- [Native SolidWorks drawing](Metal-Part/Drawings/Metal-Part.SLDDRW)
+- [Project preview](Metal-Part/Images/solidworks-model-preview.png)
+- [Project documentation](Metal-Part/Documentation/Metal-Part-Project-Report.docx)
 
 ## Software
-
 - SOLIDWORKS Design Standard 2026
 
-## Skills demonstrated
-
-- 3D part modelling
-- Sheet-metal feature workflow
-- Flange and tab creation
-- Cut-feature design
-- Flat-pattern development
-- Engineering drawing preparation
-
-## Notes
-
-- The material is shown as **Not specified** in the provided model preview; no material grade is claimed here.
-- Dimensions, thickness, bend parameters and manufacturing tolerances should be confirmed from the SolidWorks model and drawing before being documented as specifications.
-- The included preview is a screenshot from the SolidWorks modelling session, not a manufacturing validation report.
+## About this portfolio
+Additional mechanical design projects will be added as they are completed, with native CAD files, technical drawings, images and supporting documentation.
 
 ## Author
-
 Suhani Tyagi
