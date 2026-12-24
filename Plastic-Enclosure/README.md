@@ -12,7 +12,7 @@ A reverse-engineering project completed in **SOLIDWORKS** using a physical enclo
 | CAD software | SOLIDWORKS |
 | Units | MMGS |
 | Starting point | Professor-provided physical component |
-| Outputs | Editable part, technical drawing, project report and 3D-printed part |
+| Outputs | Editable part, technical drawing, project report, 3D-printed prototype and CAD screen recording |
 | Academic context | Computer Aided Design (MERSB21301), Vilnius Tech |
 
 ## Model preview
@@ -23,10 +23,11 @@ The screenshots below are extracted from a SOLIDWORKS model demonstration. They 
 
 ![Plastic enclosure – model view 4](Images/Plastic-Enclosure-View-04.jpg)
 
+## CAD model demonstration
+
+Watch the [SOLIDWORKS screen recording](Videos/README.md) to see the enclosure model rotated through multiple views, including its outer profile, openings and internal features.
+
 https://github.com/user-attachments/assets/9ea6c370-01ba-462d-a9d0-9eba8f5fcec9
-
-
-
 
 
 ## Engineering challenge
@@ -57,7 +58,7 @@ The task was to recreate an existing physical enclosure from its geometry rather
 | Project report | [Read project report](Documentation/PROJECT-REPORT.md) |
 | CAD screenshots | [View images](Images/) |
 | 3D-print documentation | [Open 3D-print folder](3D-Print/) |
-| Model demonstration | [Open video folder](Videos/) |
+| Model demonstration | [Watch the SOLIDWORKS screen recording](Videos/README.md) |
 
 ## Skills demonstrated
 
