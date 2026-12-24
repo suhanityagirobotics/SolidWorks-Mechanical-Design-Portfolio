@@ -1,57 +1,75 @@
-# Plastic Enclosure – Reverse Engineering and 3D Printing
+# Plastic Enclosure | Reverse Engineering & 3D Printing
 
-## Project Overview
+> **CAD modelling · Technical drawing · Physical prototyping**
 
-This project documents the recreation of a physical plastic enclosure supplied by the course professor. The component was inspected, measured and modelled in SOLIDWORKS, a technical drawing was prepared, and the recreated part was 3D printed.
+A reverse-engineering project completed in **SOLIDWORKS** using a physical enclosure supplied as the reference part. I inspected and measured the sample, reconstructed its geometry as a parametric 3D model, prepared a technical drawing and produced a 3D-printed recreation.
 
-The work connects physical-part inspection, reverse engineering, parametric CAD modelling, technical documentation and additive manufacturing.
+## Project at a glance
 
-## Reference Part and Features
+| Item | Details |
+|---|---|
+| Project type | Reverse engineering and mechanical CAD |
+| CAD software | SOLIDWORKS |
+| Units | MMGS |
+| Starting point | Professor-provided physical component |
+| Outputs | Editable part, technical drawing, project report and 3D-printed part |
+| Academic context | Computer Aided Design (MERSB21301), Vilnius Tech |
 
-The supplied enclosure sample has a rectangular outer profile with rounded corners. Identified features include:
+## Model preview
+
+The screenshots below are extracted from a SOLIDWORKS model demonstration. They show the recreated geometry from different orientations.
+
+![Plastic enclosure – model view 3](Images/Plastic-Enclosure-View-03.jpg)
+
+![Plastic enclosure – model view 4](Images/Plastic-Enclosure-View-04.jpg)
+
+## Engineering challenge
+
+The task was to recreate an existing physical enclosure from its geometry rather than design an entirely new component. The model includes:
+
+- Rounded rectangular outer profile
 - Corner mounting holes
-- A central circular opening
-- A rectangular cutout
-- A narrow slot
-- An inner recessed region
-- Cylindrical internal standoffs
+- Central circular opening
+- Rectangular cutout and narrow slot
+- Inner recessed region and perimeter wall
+- Internal cylindrical standoffs
 
-## Workflow
+## Reverse-engineering and CAD workflow
 
-1. Inspect the professor-provided physical sample.
-2. Measure the main dimensions, openings, wall features and standoff locations.
-3. Recreate the geometry in SOLIDWORKS using extrusion, cut, boss and fillet features.
-4. Generate a technical drawing from the 3D model.
-5. 3D print the recreated component.
+1. **Inspect the reference:** examine the physical sample and identify its main geometric and functional features.
+2. **Measure and interpret:** use basic measuring tools to establish modelling references for the overall shape, openings, wall features and standoff locations.
+3. **Build the CAD model:** recreate the base geometry and details in SOLIDWORKS using extrusion, cut, boss and fillet operations.
+4. **Create the drawing:** generate orthographic drawing views and communicate the component geometry with dimensions, centrelines and annotations.
+5. **Produce the prototype:** 3D print the recreated component.
 
-## Software and Tools
+## Technical files
 
-- SOLIDWORKS
-- MMGS units (millimetre, gram, second)
-- Physical reference component
-- Measuring tools (ruler / calliper)
-- 3D printing
+| Deliverable | File |
+|---|---|
+| Native SOLIDWORKS part | [Open model folder](Model/) |
+| Native SOLIDWORKS drawing | [Open drawing folder](Drawings/) |
+| Project report | [Read project report](Documentation/PROJECT-REPORT.md) |
+| CAD screenshots | [View images](Images/) |
+| 3D-print documentation | [Open 3D-print folder](3D-Print/) |
+| Model demonstration | [Open video folder](Videos/) |
 
-## Project Files
+## Skills demonstrated
 
-- `Model/Lab-5.SLDPRT` – editable SOLIDWORKS part model
-- `Drawings/Lab-5.SLDDRW` – technical drawing
-- `Documentation/PROJECT-REPORT.md` – project report
-- `Documentation/Plastic-Enclosure-Report.docx` – formatted report (downloadable copy supplied separately)
-- `Images/` – reference, CAD and printed-part photographs
+- Reverse engineering from a physical reference
+- Geometric inspection and measurement interpretation
+- Parametric 3D modelling in SOLIDWORKS
+- Extrusion, cut, boss and fillet feature workflows
+- Technical drawing preparation and dimensioning
+- Additive manufacturing and physical prototyping
 
-## Skills Demonstrated
+## Validation and scope
 
-Reverse engineering · Physical measurement · SOLIDWORKS part modelling · Technical drawing · Additive manufacturing · 3D printing
-
-## Further Validation
-
-The project confirms that a recreated component was 3D printed. Printer model, material, layer height, infill, print orientation, print time and dimensional accuracy should be documented only when measured or confirmed. A dimensional comparison between the physical reference and printed output would strengthen the validation.
+The available project records confirm that the recreated part was 3D printed. Printer model, filament/material, layer height, infill, support strategy, print orientation, print time and dimensional deviation measurements were not supplied, so they are not claimed here. A measured comparison between the reference sample, CAD model and printed part would be a useful next validation step.
 
 ---
 
-**Prepared by:** Suhani Tyagi  
-**Course:** Computer Aided Design (MERSB21301)  
-**Department:** Mechatronics, Robotics and Digital Manufacturing  
+**Author:** Suhani Tyagi  
 **Institution:** Vilnius Tech  
+**Department:** Mechatronics, Robotics and Digital Manufacturing  
+**Course:** Computer Aided Design (MERSB21301)  
 **Software:** SOLIDWORKS
