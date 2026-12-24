@@ -15,6 +15,28 @@ The project demonstrates mechanical part modelling, multi-component assembly des
 - Multi-component SOLIDWORKS assembly
 - A3 engineering drawing with orthographic and isometric views
 
+## Project Gallery
+
+### Isometric Assembly View
+
+![Robotic gripper isometric assembly](01-isometric.jpg)
+
+### Alternate Assembly Angle
+
+![Robotic gripper alternate angle](02-angle.jpg)
+
+### Side View
+
+![Robotic gripper side view](03-side.jpg)
+
+### Mechanical Detail
+
+![Robotic gripper mechanical detail](04-detail.jpg)
+
+## Assembly Demonstration
+
+Watch the [Robotic Gripper Assembly Demo](https://github.com/user-attachments/assets/0a22aa8a-9b63-46ce-a347-d41211b6224d).
+
 ## Main Components
 
 | Component | Role |
@@ -25,12 +47,6 @@ The project demonstrates mechanical part modelling, multi-component assembly des
 | Connecting linkages | Transfer movement through the mechanism |
 | Gripper jaws | Form the gripping interface |
 | Pivot connections | Join moving mechanical components |
-
-## Assembly Demonstration
-
-Watch the [Robotic Gripper Assembly Demo](https://github.com/user-attachments/assets/0a22aa8a-9b63-46ce-a347-d41211b6224d).
-
-> The video is linked as a GitHub-hosted attachment. A repository-local video file can be added later under `Video/` if preferred.
 
 ## Software and Methods
 
@@ -52,9 +68,10 @@ Watch the [Robotic Gripper Assembly Demo](https://github.com/user-attachments/as
 
 - [Assembly model](gripper.SLDASM) – native SOLIDWORKS assembly
 - [Assembly drawing](gripper%20drawing.SLDDRW) – native SOLIDWORKS drawing
-- `Images/` – assembly screenshots and drawing previews (to be added)
+- Individual `.SLDPRT` component files – supporting parts used by the assembly
+- `01-isometric.jpg`, `02-angle.jpg`, `03-side.jpg`, `04-detail.jpg` – project gallery images
 
-**Important:** The assembly may rely on external referenced part files. To make it fully portable, include every referenced `.SLDPRT` component file in the project and preserve the reference folder structure.
+**Important:** Keep the assembly and its referenced component files together when downloading or sharing the project. SOLIDWORKS may need the referenced `.SLDPRT` files to open the assembly correctly.
 
 ## Verification and Future Work
 
