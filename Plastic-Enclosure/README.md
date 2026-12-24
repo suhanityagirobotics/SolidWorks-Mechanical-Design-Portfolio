@@ -23,6 +23,12 @@ The screenshots below are extracted from a SOLIDWORKS model demonstration. They 
 
 ![Plastic enclosure – model view 4](Images/Plastic-Enclosure-View-04.jpg)
 
+https://github.com/user-attachments/assets/9ea6c370-01ba-462d-a9d0-9eba8f5fcec9
+
+
+
+
+
 ## Engineering challenge
 
 The task was to recreate an existing physical enclosure from its geometry rather than design an entirely new component. The model includes:
