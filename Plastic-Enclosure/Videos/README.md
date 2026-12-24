@@ -1,7 +1,7 @@
-# Model Demonstration Video
+# SOLIDWORKS Model Demonstration
 
-Place the SOLIDWORKS screen recording in this folder.
+[**Watch the Plastic Enclosure screen recording**](https://github.com/user-attachments/assets/9ea6c370-01ba-462d-a9d0-9eba8f5fcec9)
 
-Recommended filename: `Plastic-Enclosure-3D-Model-Demonstration.mp4`
+The recording is hosted as a GitHub video attachment and is linked from the main project README. It demonstrates the SOLIDWORKS model from multiple orientations, highlighting the enclosure profile, openings and internal features.
 
-The recording is a model-view demonstration. For a polished portfolio, record the final model outside sketch-editing mode and include a clean rotation showing the outer profile, recessed region, openings and internal standoffs.
+For the full project context, see the [main project overview](../README.md).
