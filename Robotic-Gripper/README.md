@@ -28,14 +28,9 @@ The project demonstrates mechanical part modelling, multi-component assembly des
 
 ## Assembly Demonstration
 
-[Watch the Robotic Gripper Assembly Demo] (https://github.com/user-attachments/assets/0a22aa8a-9b63-46ce-a347-d41211b6224d)
+Watch the [Robotic Gripper Assembly Demo](https://github.com/user-attachments/assets/0a22aa8a-9b63-46ce-a347-d41211b6224d).
 
-
-
-
-
-
-
+> The video is linked as a GitHub-hosted attachment. A repository-local video file can be added later under `Video/` if preferred.
 
 ## Software and Methods
 
@@ -55,12 +50,11 @@ The project demonstrates mechanical part modelling, multi-component assembly des
 
 ## Project Files
 
-- `Model/` – native SOLIDWORKS assembly and referenced part files
-- `Drawings/` – native drawing and PDF export
-- `Images/` – assembly screenshots and drawing previews
-- `Documentation/` – supporting project notes
+- [Assembly model](gripper.SLDASM) – native SOLIDWORKS assembly
+- [Assembly drawing](gripper%20drawing.SLDDRW) – native SOLIDWORKS drawing
+- `Images/` – assembly screenshots and drawing previews (to be added)
 
-> **Assembly note:** The `.SLDASM` file depends on its referenced `.SLDPRT` component files. Keep the original file references and folder structure together when sharing the project.
+**Important:** The assembly may rely on external referenced part files. To make it fully portable, include every referenced `.SLDPRT` component file in the project and preserve the reference folder structure.
 
 ## Verification and Future Work
 
