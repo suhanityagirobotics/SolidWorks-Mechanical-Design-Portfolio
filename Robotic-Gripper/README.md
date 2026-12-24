@@ -26,6 +26,17 @@ The project demonstrates mechanical part modelling, multi-component assembly des
 | Gripper jaws | Form the gripping interface |
 | Pivot connections | Join moving mechanical components |
 
+## Assembly Demonstration
+
+[Watch the Robotic Gripper Assembly Demo] (https://github.com/user-attachments/assets/0a22aa8a-9b63-46ce-a347-d41211b6224d)
+
+
+
+
+
+
+
+
 ## Software and Methods
 
 - SOLIDWORKS Design 2026
